@@ -1,0 +1,24 @@
+# Remove dependecy package files
+vendor/
+
+# Remove build files
+build/
+dist/
+
+# Remove IDE specific files
+.idea/
+.vscode/
+
+# Remove OS specific files
+.DS_Store
+Thumbs.db
+
+# Remove log fileslogs/
+*.log
+
+# Remove temporary files
+*.tmp
+*.temp
+
+# Remove ENV files
+.env
